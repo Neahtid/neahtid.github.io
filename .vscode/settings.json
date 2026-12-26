@@ -1,11 +1,11 @@
 {
   "workbench.colorCustomizations": {
-    "titleBar.activeBackground": "#FFFFFF",
-    "titleBar.activeForeground": "#111111",
-    "titleBar.inactiveBackground": "#FFFFFF",
+    "titleBar.activeBackground": "#0E2CF0",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#0E2CF0",
     "titleBar.inactiveForeground": "#666666",
-    "activityBar.background": "#0E2CF0",
-    "activityBar.foreground": "#FFFFFF",
-    "activityBar.inactiveForeground": "#FFFFFFB3"
+    "activityBar.background": "#FFFFFF",
+    "activityBar.foreground": "#0E2CF0",
+    "activityBar.inactiveForeground": "#0E2CF0B3"
   }
 }
